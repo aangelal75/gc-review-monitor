@@ -1,12 +1,12 @@
 {
-  "total": 276,
-  "sum": 1164,
+  "total": 277,
+  "sum": 1169,
   "breakdown": {
     "1": 40,
     "2": 11,
     "3": 4,
     "4": 15,
-    "5": 206
+    "5": 207
   },
   "seen_review_ids": [
     "Debra Fulcher|1790787585",
@@ -15,7 +15,8 @@
     "Mikayla Garrison|1786823308",
     "STEPHEN PENDLETON|1786126333",
     "Daniel|1792810527",
-    "Bryan Doran|1793480772"
+    "Bryan Doran|1793480772",
+    "Lara Glynn|1796774638"
   ],
   "google_rating": 4.3,
   "bootstrapped": true,
