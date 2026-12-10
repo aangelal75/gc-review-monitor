@@ -1,12 +1,12 @@
 {
-  "total": 232,
-  "sum": 1008,
+  "total": 233,
+  "sum": 1013,
   "breakdown": {
     "1": 26,
     "2": 9,
     "3": 6,
     "4": 9,
-    "5": 182
+    "5": 183
   },
   "seen_review_ids": [
     "Phil Erdmann|1791240488",
@@ -17,7 +17,8 @@
     "Sam Brandon|1792376106",
     "Abraham|1793313975",
     "A K|1793813944",
-    "Chelsea Cox|1794263582"
+    "Chelsea Cox|1794263582",
+    "Nancy Kotinek|1796833346"
   ],
   "google_rating": 4.1,
   "bootstrapped": true,

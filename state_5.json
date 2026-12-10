@@ -1,11 +1,11 @@
 {
-  "total": 227,
-  "sum": 1006,
+  "total": 228,
+  "sum": 1010,
   "breakdown": {
     "1": 30,
     "2": 0,
     "3": 0,
-    "4": 9,
+    "4": 10,
     "5": 188
   },
   "seen_review_ids": [
@@ -15,7 +15,8 @@
     "D J|1786203081",
     "Leonora Vazquez|1784721416",
     "Bridgette Boykin|1784490136",
-    "Joshua Elder|1794091037"
+    "Joshua Elder|1794091037",
+    "Heidi Berube|1796852580"
   ],
   "google_rating": 4.2,
   "bootstrapped": true,
