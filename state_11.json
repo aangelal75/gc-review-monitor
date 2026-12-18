@@ -1,12 +1,12 @@
 {
-  "total": 120,
-  "sum": 503,
+  "total": 121,
+  "sum": 508,
   "breakdown": {
     "1": 15,
     "2": 8,
     "3": 5,
     "4": 3,
-    "5": 89
+    "5": 90
   },
   "seen_review_ids": [
     "Michael Varela|1792062430",
@@ -17,7 +17,8 @@
     "Kim Wells|1792277650",
     "David Schwab|1792684970",
     "Destiny Bonds|1793803884",
-    "Robert Tucker|1793996902"
+    "Robert Tucker|1793996902",
+    "Aimee Alfonso|1797545357"
   ],
   "google_rating": 4.2,
   "bootstrapped": true,

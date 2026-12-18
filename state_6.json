@@ -1,12 +1,12 @@
 {
-  "total": 360,
-  "sum": 1430,
+  "total": 361,
+  "sum": 1435,
   "breakdown": {
     "1": 69,
     "2": 17,
     "3": 3,
     "4": 37,
-    "5": 234
+    "5": 235
   },
   "seen_review_ids": [
     "Emily Roy|1791408234",
@@ -24,7 +24,8 @@
     "Brandi|1793669107",
     "Rahima Moton|1795367952",
     "Hardik|1795540851",
-    "Usman Sami|1795570739"
+    "Usman Sami|1795570739",
+    "Kyle Royce|1797554364"
   ],
   "google_rating": 4,
   "bootstrapped": true,
