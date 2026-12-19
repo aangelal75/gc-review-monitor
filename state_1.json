@@ -1,12 +1,12 @@
 {
-  "total": 318,
-  "sum": 1403,
+  "total": 319,
+  "sum": 1408,
   "breakdown": {
     "1": 30,
     "2": 15,
     "3": 6,
     "4": 10,
-    "5": 257
+    "5": 258
   },
   "seen_review_ids": [
     "Jimmy Rodriguez|1790718780",
@@ -18,7 +18,8 @@
     "virus the wolf|1795546562",
     "Rena Macd|1795909567",
     "Monte Lesher|1796877312",
-    "Michele|1797084725"
+    "Michele|1797084725",
+    "Patrick Cook|1797658989"
   ],
   "google_rating": 4,
   "bootstrapped": true,
