@@ -1,12 +1,12 @@
 {
-  "total": 233,
-  "sum": 1013,
+  "total": 235,
+  "sum": 1023,
   "breakdown": {
     "1": 26,
     "2": 9,
     "3": 6,
     "4": 9,
-    "5": 183
+    "5": 185
   },
   "seen_review_ids": [
     "Phil Erdmann|1791240488",
@@ -18,7 +18,9 @@
     "Abraham|1793313975",
     "A K|1793813944",
     "Chelsea Cox|1794263582",
-    "Nancy Kotinek|1796833346"
+    "Nancy Kotinek|1796833346",
+    "Theodore Bartlett|1797797800",
+    "Isabella Conrad|1797796961"
   ],
   "google_rating": 4.1,
   "bootstrapped": true,
