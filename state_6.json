@@ -1,12 +1,12 @@
 {
-  "total": 362,
-  "sum": 1440,
+  "total": 363,
+  "sum": 1445,
   "breakdown": {
     "1": 69,
     "2": 17,
     "3": 3,
     "4": 37,
-    "5": 236
+    "5": 237
   },
   "seen_review_ids": [
     "Emily Roy|1791408234",
@@ -26,7 +26,8 @@
     "Hardik|1795540851",
     "Usman Sami|1795570739",
     "Kyle Royce|1797554364",
-    "Kuriakose Antony|1797734719"
+    "Kuriakose Antony|1797734719",
+    "Carmen Tristan|1797954780"
   ],
   "google_rating": 4,
   "bootstrapped": true,

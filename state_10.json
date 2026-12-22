@@ -1,12 +1,12 @@
 {
-  "total": 148,
-  "sum": 674,
+  "total": 149,
+  "sum": 679,
   "breakdown": {
     "1": 12,
     "2": 1,
     "3": 0,
     "4": 15,
-    "5": 120
+    "5": 121
   },
   "seen_review_ids": [
     "Donald Pearce|1790948566",
@@ -18,7 +18,8 @@
     "Andrea Layne|1793326215",
     "Christopher Thornton|1794966917",
     "Tiffany Waldrum|1796440797",
-    "Shannon Sammon|1797618950"
+    "Shannon Sammon|1797618950",
+    "Dipika Vatani|1797957698"
   ],
   "google_rating": 4.6,
   "bootstrapped": true,
