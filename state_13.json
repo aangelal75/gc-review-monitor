@@ -1,12 +1,12 @@
 {
-  "total": 108,
-  "sum": 427,
+  "total": 109,
+  "sum": 432,
   "breakdown": {
     "1": 25,
     "2": 2,
     "3": 1,
     "4": 5,
-    "5": 75
+    "5": 76
   },
   "seen_review_ids": [
     "M. Swift|1791936520",
@@ -16,7 +16,8 @@
     "Jennifer Cook|1788126021",
     "Shan Marie|1795040520",
     "p smlliw|1795717761",
-    "We Mo|1796759966"
+    "We Mo|1796759966",
+    "Wendell Brooks|1797983438"
   ],
   "google_rating": 4,
   "bootstrapped": true,
