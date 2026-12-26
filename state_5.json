@@ -1,12 +1,12 @@
 {
-  "total": 228,
-  "sum": 1010,
+  "total": 229,
+  "sum": 1015,
   "breakdown": {
     "1": 30,
     "2": 0,
     "3": 0,
     "4": 10,
-    "5": 188
+    "5": 189
   },
   "seen_review_ids": [
     "Jeanette Hasenkamp|1789803000",
@@ -16,7 +16,8 @@
     "Leonora Vazquez|1784721416",
     "Bridgette Boykin|1784490136",
     "Joshua Elder|1794091037",
-    "Heidi Berube|1796852580"
+    "Heidi Berube|1796852580",
+    "Dary Amo|1798306053"
   ],
   "google_rating": 4.2,
   "bootstrapped": true,
