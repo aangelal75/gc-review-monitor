@@ -1,8 +1,8 @@
 {
-  "total": 114,
-  "sum": 487,
+  "total": 115,
+  "sum": 488,
   "breakdown": {
-    "1": 18,
+    "1": 19,
     "2": 1,
     "3": 3,
     "4": 2,
@@ -14,9 +14,10 @@
     "Marshall McCullough|1789229929",
     "2wheeled Demon|1788724416",
     "Brian Wright|1787009668",
-    "jalen gonzales|1794938371"
+    "jalen gonzales|1794938371",
+    "Emma Vera|1798472760"
   ],
-  "google_rating": 4.3,
+  "google_rating": 4.2,
   "bootstrapped": true,
   "week_baseline": {
     "total": 114,
