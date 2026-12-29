@@ -1,12 +1,12 @@
 {
-  "total": 115,
-  "sum": 488,
+  "total": 116,
+  "sum": 493,
   "breakdown": {
     "1": 19,
     "2": 1,
     "3": 3,
     "4": 2,
-    "5": 90
+    "5": 91
   },
   "seen_review_ids": [
     "Theresa Rowell|1790714513",
@@ -15,7 +15,8 @@
     "2wheeled Demon|1788724416",
     "Brian Wright|1787009668",
     "jalen gonzales|1794938371",
-    "Emma Vera|1798472760"
+    "Emma Vera|1798472760",
+    "William lone|1798509128"
   ],
   "google_rating": 4.2,
   "bootstrapped": true,
